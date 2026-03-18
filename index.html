@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Dionyssos – Griechische Spezialitäten in Hagenburg</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <img src="https://dionyssos-hagenburg.de/wp-content/uploads/2022/12/Logo.png" alt="Dionyssos Logo"
+            class="nav-logo-img">
+        <ul class="nav-links">
+            <li><a href="#ueber-uns">Über uns</a></li>
+            <li><a href="#speisekarte">Speisekarte</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+        <a href="tel:+4950337536" class="btn btn-primary">05033 / 7536</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <img src="https://dionyssos-hagenburg.de/wp-content/uploads/2022/12/Logo.png" alt="Dionyssos"
+                class="hero-logo">
+            <p class="hero-eyebrow">Griechisches Restaurant · Hagenburg am Steinhuder Meer</p>
+            <h1>Taverne<br><em>Dionyssos</em></h1>
+            <p class="hero-sub">Griechische Spezialitäten · Gemütliche Tavernen-Atmosphäre · Herzlich willkommen</p>
+            <div class="hero-cta">
+                <a href="#speisekarte" class="btn btn-primary">Zur Speisekarte</a>
+                <a href="#kontakt" class="btn btn-outline">Öffnungszeiten & Anfahrt</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="ueber-uns">
+        <div class="container">
+            <p class="section-label">Über uns</p>
+            <h2 class="section-title">Ein Stück Griechenland<br>am Steinhuder Meer</h2>
+            <div class="about-grid">
+                <div class="about-images">
+                    <img src="https://dionyssos-hagenburg.de/wp-content/uploads/2022/12/Dionyssos-Gastraum.jpg"
+                        alt="Gastraum">
+                    <img src="https://dionyssos-hagenburg.de/wp-content/uploads/2022/12/Tresen.jpg" alt="Tresen">
+                    <div class="about-badge">
+                        <span class="num">4,3 ★</span>
+                        <span class="lbl">668 Google-Bewertungen</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Herzlich willkommen bei Georgios & Team</h3>
+                    <p>Das Restaurant Dionyssos in Hagenburg steht für authentische griechische Küche, herzliche
+                        Gastfreundschaft und eine gemütliche Taverne-Atmosphäre, in der man sich sofort wohlfühlt.</p>
+                    <p>Hauseigene Rezepte und die richtige Würze sorgen für einzigartige Geschmackserlebnisse – mit
+                        denen selbst Kenner nicht gerechnet haben.</p>
+                    <p>Die Taverne bietet Platz für Festlichkeiten bis zu <strong>80 Personen</strong>. Spezielle
+                        Menüwünsche werden gerne erfüllt. In den Sommermonaten stehen auch Außensitzplätze bereit.</p>
+                    <ul class="feature-list">
+                        <li>Authentische griechische Küche mit hauseigenen Rezepten</li>
+                        <li>Reichhaltiges Salatbuffet zur Selbstbedienung</li>
+                        <li>Außensitzplätze in den Sommermonaten</li>
+                        <li>Festlichkeiten & Gruppen bis zu 80 Personen</li>
+                        <li>Warme Küche bis 21:30 Uhr · Tischreservierung erbeten</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="speisekarte">
+        <div class="container">
+            <p class="section-label">Speisekarte</p>
+            <h2 class="section-title">Unsere Gerichte</h2>
+            <p class="section-text">Eine Auswahl unserer beliebtesten griechischen Spezialitäten – frisch zubereitet
+                nach hauseigenen Rezepten.</p>
+            <div class="menu-tabs">
+                <button class="tab-btn active" onclick="showCat('vorspeisen',this)">Vorspeisen</button>
+                <button class="tab-btn" onclick="showCat('hauptspeisen',this)">Hauptgerichte</button>
+                <button class="tab-btn" onclick="showCat('grill',this)">Vom Grill</button>
+                <button class="tab-btn" onclick="showCat('desserts',this)">Desserts</button>
+            </div>
+
+            <div id="cat-vorspeisen">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div>
+                            <h4>Tzatziki</h4>
+                            <p>Joghurt, Knoblauch, Gurke, Olivenöl</p>
+                        </div><span class="menu-price">5,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Taramosalata</h4>
+                            <p>Cremiger Fischrogen-Dip mit Fladenbrot</p>
+                        </div><span class="menu-price">5,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Saganaki</h4>
+                            <p>Gebratener Halloumi-Käse mit Zitrone</p>
+                        </div><span class="menu-price">7,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Dolmades</h4>
+                            <p>Gefüllte Weinblätter mit Reis & Kräutern</p>
+                        </div><span class="menu-price">6,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Kalamari</h4>
+                            <p>Frittierte Tintenfischringe, Knoblauchdip</p>
+                        </div><span class="menu-price">9,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Mezedes-Teller (für 2)</h4>
+                            <p>Auswahl klassischer griechischer Vorspeisen</p>
+                        </div><span class="menu-price">16,90 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="cat-hauptspeisen" style="display:none">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div>
+                            <h4>Gyros Spezial</h4>
+                            <p>Gyros vom Spieß, Zaziki, Pommes & Reis</p>
+                        </div><span class="menu-price">12,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Moussaka</h4>
+                            <p>Überbackenes Auberginen-Hackfleisch-Gratin</p>
+                        </div><span class="menu-price">14,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Stifado</h4>
+                            <p>Lammragout mit Perlzwiebeln & Zimtaroma</p>
+                        </div><span class="menu-price">17,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Kleftiko</h4>
+                            <p>Im Ofen geschmorte Lammkeule, Gemüse</p>
+                        </div><span class="menu-price">19,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Meteora-Platte (für 2)</h4>
+                            <p>3 Suflaki, 3 Suzuki, Putenbrustfilets, Gyros, 2 Steaks, Pommes, Reis, Bauernsalat</p>
+                        </div><span class="menu-price">52,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Gemischter Fischteller</h4>
+                            <p>Tagesfrischer Fang mit Beilage & Salat</p>
+                        </div><span class="menu-price">21,90 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="cat-grill" style="display:none">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div>
+                            <h4>Lammkoteletts</h4>
+                            <p>Zarte Koteletts vom Grill, Kräuterbutter</p>
+                        </div><span class="menu-price">22,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Suflaki</h4>
+                            <p>Fleischspieß, Pommes frites & Reis</p>
+                        </div><span class="menu-price">14,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Suflaki überbacken</h4>
+                            <p>Mit Käse überbacken, Pommes & Reis</p>
+                        </div><span class="menu-price">16,40 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Bifteki</h4>
+                            <p>Griechisches Hacksteak, gefüllt mit Feta</p>
+                        </div><span class="menu-price">15,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Putenbrustfilet</h4>
+                            <p>Vom Grill, mit Beilagen & Salatbuffet</p>
+                        </div><span class="menu-price">16,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Garnelen-Spieß</h4>
+                            <p>Gegrillte Garnelen, Knoblauch, Olivenöl</p>
+                        </div><span class="menu-price">18,90 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="cat-desserts" style="display:none">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div>
+                            <h4>Baklava</h4>
+                            <p>Blätterteig mit Honig & Walnüssen</p>
+                        </div><span class="menu-price">4,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Galaktoboureko</h4>
+                            <p>Grießpudding im Filoteig, Vanillesirup</p>
+                        </div><span class="menu-price">5,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Loukoumades</h4>
+                            <p>Griechische Krapfen, Honig & Zimt</p>
+                        </div><span class="menu-price">5,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Joghurt mit Honig</h4>
+                            <p>Schafsjogurt, Walnüsse, Thymian-Honig</p>
+                        </div><span class="menu-price">4,90 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <p style="text-align:center; margin-top: 1.5rem; color: var(--text-light); font-size: 0.82rem;">
+                Vollständige Speisekarte als PDF:
+                <a href="https://dionyssos-hagenburg.de/wp-content/uploads/2025/11/Karte-ausserhaus-neu-25.pdf"
+                    target="_blank" style="color: var(--terracotta);">Download hier</a>
+                · Alle Preise inkl. MwSt. · Barzahlung erbeten
+            </p>
+        </div>
+    </section>
+
+    <div class="quote-banner">
+        <div class="stars">★★★★★</div>
+        <blockquote>
+            „Nicht ein einziges Mal enttäuscht worden – ein kleines Juwel."
+            <span class="quote-attr">– Stammgast seit 7 Jahren · Google Rezension</span>
+        </blockquote>
+    </div>
+
+    <section id="galerie">
+        <div class="container">
+            <p class="section-label">Galerie</p>
+            <h2 class="section-title" style="color: var(--warm-sand);">Eindrücke aus unserem Haus</h2>
+            <p class="section-text" style="color: rgba(240,230,204,0.65);">Mediterrane Atmosphäre, herzliche Gastgeber
+                und Gerichte, die für sich sprechen.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://dionyssos-hagenburg.de/wp-content/uploads/2022/12/Dionyssos-Eingang.jpg"
+                        alt="Eingang Restaurant Dionyssos">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://dionyssos-hagenburg.de/wp-content/uploads/elementor/thumbs/Gericht-pzhfwpsy1g9cj8mkr1nato2tgxjxw1xpftswwkx7ta.jpg"
+                        alt="Gericht">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://dionyssos-hagenburg.de/wp-content/uploads/elementor/thumbs/Gericht10-q18kmx0anb7gyv4jxev3v4pti225g6ip2bhy109fbi.jpg"
+                        alt="Gericht">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://dionyssos-hagenburg.de/wp-content/uploads/elementor/thumbs/Gericht7-q0i0ghmq11hzrbmeq4nodidrjdtkwfvb34g9zmqk0e.jpg"
+                        alt="Gericht">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://dionyssos-hagenburg.de/wp-content/uploads/2022/12/Feste_feiern-1.jpg"
+                        alt="Feste feiern">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://dionyssos-hagenburg.de/wp-content/uploads/elementor/thumbs/Gericht2-pzhfwqqs8aamuul7lk1xe5ua2bfb3r1frygeduvtn2.jpg"
+                        alt="Gericht">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontakt">
+        <div class="container">
+            <p class="section-label">Anfahrt & Kontakt</p>
+            <h2 class="section-title">So finden Sie uns</h2>
+            <div class="contact-grid">
+                <div>
+                    <p
+                        style="font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-light); margin-bottom: 1rem;">
+                        Öffnungszeiten</p>
+                    <table class="hours-table">
+                        <tr class="closed">
+                            <td>Montag</td>
+                            <td>Ruhetag</td>
+                        </tr>
+                        <tr>
+                            <td>Dienstag</td>
+                            <td>17:00 – 23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Mittwoch</td>
+                            <td>17:00 – 23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Donnerstag</td>
+                            <td>17:00 – 23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Freitag</td>
+                            <td>17:00 – 23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Samstag</td>
+                            <td>17:00 – 23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Sonntag & Feiertage</td>
+                            <td>12:00–14:30 · 17:00–22:00</td>
+                        </tr>
+                    </table>
+                    <p class="hours-note">Warme Küche bis 21:30 Uhr · Tischreservierung erbeten!<br>An Feiertagen
+                        montags ist das Restaurant geöffnet, der Ruhetag verschiebt sich auf Dienstag.</p>
+                </div>
+                <div class="contact-details">
+                    <div>
+                        <p class="c-label">Adresse</p>
+                        <p class="c-val">Altenhäger Straße 79<br>31558 Hagenburg</p>
+                    </div>
+                    <div>
+                        <p class="c-label">Telefon & Fax</p>
+                        <p class="c-val"><a href="tel:+4950337536">05033 / 7536</a></p>
+                    </div>
+                    <div>
+                        <p class="c-label">Website</p>
+                        <p class="c-val"><a href="https://dionyssos-hagenburg.de"
+                                target="_blank">dionyssos-hagenburg.de</a></p>
+                    </div>
+                    <div>
+                        <p class="c-label">Hinweise</p>
+                        <p class="c-val"
+                            style="font-family:'Lato',sans-serif; font-size:0.9rem; font-weight:300; color:var(--text-mid);">
+                            Barzahlung erbeten · Außensitzplätze im Sommer · Platz für bis zu 80 Personen</p>
+                    </div>
+                    <div class="map-frame">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2424.0!2d9.343252!3d52.438447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47b07dc0516abcbb%3A0x71a9fd17bf8ea551!2sRestaurant%20Dionyssos!5e0!3m2!1sde!2sde!4v1"
+                            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <img src="https://dionyssos-hagenburg.de/wp-content/uploads/2022/12/Logo.png" alt="Dionyssos"
+            style="height:34px; opacity:0.35; display:block; margin:0 auto 1rem;">
+        <p>© 2025 Restaurant Dionyssos · Inh. Georgios Christou</p>
+        <p>Altenhäger Str. 79, 31558 Hagenburg · <a href="tel:+4950337536">05033 / 7536</a></p>
+        <p style="margin-top:0.4rem; font-size:0.75rem;">
+            <a href="https://dionyssos-hagenburg.de/datenschutz/" target="_blank">Datenschutz</a> ·
+            <a href="https://dionyssos-hagenburg.de/disclaimer/" target="_blank">Disclaimer</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
